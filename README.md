@@ -7,8 +7,7 @@ I’m [Cisco](https://pacrp.net/discord) a guy with a passion for gaming and pro
 To be honest, little skill in either category.  
 However, that doesn’t stop me from loving both.  
 
-• 💬 Ask me about anything, I am happy to help;  
-• 📫 How to reach me: [Discord](https://pacrp.net/discord);  
+
   
 **Languages and Tools:**  
 
